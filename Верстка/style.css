@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a, p, h1, h2, h3
+{
+  font-family: 'Roboto', 'Open Sans', sans-serif;
+  color: black;
+}
+
+h1
+{
+  font-size: 46px;
+}
+
+p
+{
+  font-size: 18px;
+  color: grey;
+}
+
+body
+{
+  min-width: 1200px;
+}
+
+.grey-bg
+{
+  background-color: #eeeff1;
+  
+}
+
+header
+{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-col
+{
+  width: 60%;
+  padding: 60px 0 60px 0;
+}
+
+.header-row
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.header-nav
+{
+  display: flex;
+  gap: 50px;
+}
+
+.header-nav a
+{
+  text-transform: uppercase;
+  text-decoration: none;
+  flex-wrap: nowrap;
+}
+
+.header-nav a:hover
+{
+  color: #34547a;
+}
+
+.header-block
+{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.header-block-img
+{
+  width: 450px;
+}
+
+.header-block-text
+{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}у
+
+.header-block h1
+{
+  font-size: 46px;
+}
+
+.header-block p
+{
+  color: grey;
+}
+
+.write-me
+{
+  text-transform: uppercase;
+  text-decoration: none;
+  background-color: #34547a;
+  color: white;
+  padding: 20px 40px;
+}
+
+.about
+{
+  width: 50%;
+  margin: 80px auto 80px auto;
+  text-align: center;
+}
+
+.about h1
+{
+  margin-bottom: 20px;
+}
+
+.icons
+{
+  display: flex;
+  justify-content: center;
+  background-color: #34547a;
+  gap: 100px;
+  padding: 80px;
+}
+
+.icons img
+{
+  width: 60px;
+}
+
+
+.skills 
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 200px;
+  padding: 80px;
+}
+
+.skills-bars
+{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.skills-bars h1
+{
+  margin-bottom: 20px;
+}
+
+.skill h3
+{
+  color: grey;
+  font-weight: 400;
+  font-size: 16;
+  margin-bottom: 10px;
+}
+
+.progress-bar
+{
+  background-color: rgb(182, 182, 182);
+  width: 400px;
+}
+
+.progress-bar div
+{
+  height: 10px;
+  background-color: #34547a;
+}
+
+.pb-line-1
+{
+  width: 70%;
+}
+
+.pb-line-2
+{
+  width: 90%;
+}
+
+.pb-line-3
+{
+  width: 80%;
+}
+
+.skills img
+{
+  height: 500px;
+}
+
+.video-block
+{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  padding: 80px;
+}
+
+.video-block video
+{
+  max-width: 1200px;
+}
+
+footer
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #34547a;
+  padding: 80px 160px;
+}
+
+.footer-text h2, .footer-text p
+{
+  color: white;
+}
+
+footer h2
+{
+  font-weight: normal;
+}
+
+.footer-text
+{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.links
+{
+  display: flex;
+  gap: 40px;
+}
+
+.links img
+{
+  max-width: 120px;
+}
+
+.links img:hover
+{
+
+}
+

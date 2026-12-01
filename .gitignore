@@ -1,0 +1,47 @@
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+
+node_modules/
+bower_components/
+
+dist/
+build/
+.cache/
+.temp/
+tmp/
+
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+
+coverage/
+
+.idea/
+*.suo
+*.user
